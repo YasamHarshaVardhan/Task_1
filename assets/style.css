@@ -1,0 +1,29 @@
+:root {
+  --brand: #4f46e5;
+  --brand-600: #4338ca;
+}
+
+/* Logo Dot */
+.logo-dot {
+  width: 14px;
+  height: 14px;
+  background: var(--brand);
+  display: inline-block;
+}
+
+/* Hero Background Gradient */
+.bg-gradient {
+  background: linear-gradient(135deg, rgba(79,70,229,.08), rgba(79,70,229,.02));
+}
+
+/* Primary Button Custom */
+.btn-primary {
+  --bs-btn-bg: var(--brand);
+  --bs-btn-hover-bg: var(--brand-600);
+  --bs-btn-border-color: var(--brand);
+}
+
+/* Rounded section cards */
+.rounded-4 {
+  border-radius: 1rem !important;
+}
